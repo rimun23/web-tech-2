@@ -1,12 +1,14 @@
 {
-  "name": "wt2-week1",
+  "name": "assignment1-songs-api",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Pure Node.js REST-style JSON API for Songs (Variant 7)",
+  "main": "src/server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC"
+  "keywords": ["nodejs", "http", "rest-api"],
+  "author": "Naumkin David",
+  "license": "ISC",
+  "dependencies": {}
 }

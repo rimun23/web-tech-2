@@ -1,0 +1,65 @@
+[
+  {
+    "id": "abc1",
+    "title": "City Blue",
+    "artist": "Mili",
+    "genre": "J-pop",
+    "durationSec": 180,
+    "createdAt": "2026-12-01T10:00:00.000Z",
+    "updatedAt": "2026-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "abc2",
+    "title": "Hero",
+    "artist": "Mili",
+    "genre": "J-pop",
+    "durationSec": 215,
+    "createdAt": "2026-12-01T10:05:00.000Z",
+    "updatedAt": "2026-12-01T10:05:00.000Z"
+  },
+  {
+    "id": "abc3",
+    "title": "Odoru Ponpokorin",
+    "artist": "Ado",
+    "genre": "J-pop",
+    "durationSec": 195,
+    "createdAt": "2026-12-01T10:10:00.000Z",
+    "updatedAt": "2026-12-01T10:10:00.000Z"
+  },
+  {
+    "id": "abc4",
+    "title": "Shake! spit out",
+    "artist": "Tempalay",
+    "genre": "J-pop",
+    "durationSec": 271,
+    "createdAt": "2026-12-01T10:15:00.000Z",
+    "updatedAt": "2026-12-01T10:15:00.000Z"
+  },
+  {
+    "id": "abc5",
+    "title": "Два друга и разбойники",
+    "artist": "Король и Шут",
+    "genre": "Horror punk",
+    "durationSec": 135,
+    "createdAt": "2026-12-01T10:20:00.000Z",
+    "updatedAt": "2026-12-01T10:20:00.000Z"
+  },
+  {
+    "id": "abc6",
+    "title": "Фред",
+    "artist": "Король и Шут",
+    "genre": "Punk rock",
+    "durationSec": 201,
+    "createdAt": "2026-12-01T10:20:00.000Z",
+    "updatedAt": "2026-12-01T10:20:00.000Z"
+  },
+  {
+    "id": "d813115a-911a-4de9-8702-f9abf8c67515",
+    "title": "Ai ai ai",
+    "artist": "Ado",
+    "genre": "J-pop",
+    "durationSec": 271,
+    "createdAt": "2026-12-20T16:24:31.234Z",
+    "updatedAt": "2026-12-20T16:24:31.234Z"
+  }
+]
