@@ -1,1 +1,56 @@
-[]
+[
+  {
+    "id": "abc2",
+    "title": "Hero",
+    "artist": "Mili",
+    "genre": "J-pop",
+    "durationSec": 215,
+    "createdAt": "2026-12-01T10:05:00.000Z",
+    "updatedAt": "2026-12-01T10:05:00.000Z"
+  },
+  {
+    "id": "abc3",
+    "title": "Odoru Ponpokorin",
+    "artist": "Ado",
+    "genre": "J-pop",
+    "durationSec": 195,
+    "createdAt": "2026-12-01T10:10:00.000Z",
+    "updatedAt": "2026-12-01T10:10:00.000Z"
+  },
+  {
+    "id": "abc4",
+    "title": "Shake! spit out",
+    "artist": "Tempalay",
+    "genre": "J-pop",
+    "durationSec": 271,
+    "createdAt": "2026-12-01T10:15:00.000Z",
+    "updatedAt": "2026-12-01T10:15:00.000Z"
+  },
+  {
+    "id": "abc5",
+    "title": "Два друга и разбойники",
+    "artist": "Король и Шут",
+    "genre": "Horror punk",
+    "durationSec": 135,
+    "createdAt": "2026-12-01T10:20:00.000Z",
+    "updatedAt": "2026-12-01T10:20:00.000Z"
+  },
+  {
+    "id": "abc6",
+    "title": "Фред",
+    "artist": "Король и Шут",
+    "genre": "Punk rock",
+    "durationSec": 201,
+    "createdAt": "2026-12-01T10:20:00.000Z",
+    "updatedAt": "2026-12-01T10:20:00.000Z"
+  },
+  {
+    "id": "f75bd410-481c-4048-be5e-34c57dd8c2d4",
+    "title": "Providence",
+    "artist": "Poor Man's Poison",
+    "genre": "Folk, rock",
+    "durationSec": 214,
+    "createdAt": "2026-12-26T20:32:35.074Z",
+    "updatedAt": "2026-12-26T20:32:35.074Z"
+  }
+]

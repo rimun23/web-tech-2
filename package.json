@@ -1,14 +1,20 @@
 {
-  "name": "assignment1-songs-api",
+  "name": "assignment2-songs-express",
   "version": "1.0.0",
-  "description": "Pure Node.js REST-style JSON API for Songs (Variant 7)",
+  "description": "Express 5 MVC API for Songs (Variant 7)",
   "main": "src/server.js",
   "scripts": {
     "start": "node src/server.js",
     "dev": "node --watch src/server.js"
   },
-  "keywords": ["nodejs", "http", "rest-api"],
+  "keywords": [
+    "express",
+    "mvc",
+    "rest-api"
+  ],
   "author": "Naumkin David",
   "license": "ISC",
-  "dependencies": {}
+  "dependencies": {
+    "express": "^5.3.0"
+  }
 }

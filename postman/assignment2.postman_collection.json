@@ -1,6 +1,6 @@
 {
   "info": {
-    "name": "Assignment 1 - Songs API (Variant 7)",
+    "name": "Assignment 2 - Songs Express API (Variant 7)",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "variable": [
@@ -10,7 +10,7 @@
     },
     {
       "key": "songId",
-      "value": "abc1"
+      "value": "a7f1c2d3-4b5e-4a6f-9c1d-111111111101"
     }
   ],
   "item": [
@@ -32,13 +32,13 @@
         "method": "GET",
         "header": [],
         "url": {
-          "raw": "{{baseUrl}}/api/songs?artist=mili",
+          "raw": "{{baseUrl}}/api/songs?artist=ado",
           "host": ["{{baseUrl}}"],
           "path": ["api", "songs"],
           "query": [
             {
               "key": "artist",
-              "value": "Mili"
+              "value": "ado"
             }
           ]
         }
@@ -68,7 +68,7 @@
         ],
         "body": {
           "mode": "raw",
-          "raw": "{\n  \"title\": \"Shake! spit out\",\n  \"artist\": \"Tempalay\",\n  \"genre\": \"J-pop\",\n  \"durationSec\": 271\n}"
+          "raw": "{\n  \"title\": \"Show\",\n  \"artist\": \"Ado\",\n  \"genre\": \"J-Pop\",\n  \"durationSec\": 189\n}"
         },
         "url": {
           "raw": "{{baseUrl}}/api/songs",
@@ -89,7 +89,7 @@
         ],
         "body": {
           "mode": "raw",
-          "raw": "{\n  \"title\": \"Два друга и разбойники\",\n  \"artist\": \"Король и Шут\",\n  \"genre\": \"Horror punk\",\n  \"durationSec\": 135\n}"
+          "raw": "{\n  \"title\": \"Bohemian Rhapsody (Remastered)\",\n  \"artist\": \"Queen\",\n  \"genre\": \"Classic Rock\",\n  \"durationSec\": 355\n}"
         },
         "url": {
           "raw": "{{baseUrl}}/api/songs/{{songId}}",
@@ -128,72 +128,6 @@
           "raw": "{{baseUrl}}/api/songs/{{songId}}",
           "host": ["{{baseUrl}}"],
           "path": ["api", "songs", "{{songId}}"]
-        }
-      }
-    },
-    {
-      "name": "Error 1 - Invalid JSON (400)",
-      "request": {
-        "method": "POST",
-        "header": [
-          {
-            "key": "Content-Type",
-            "value": "application/json"
-          }
-        ],
-        "body": {
-          "mode": "raw",
-          "raw": "{ \"title\": \"Broken JSON\", "
-        },
-        "url": {
-          "raw": "{{baseUrl}}/api/songs",
-          "host": ["{{baseUrl}}"],
-          "path": ["api", "songs"]
-        }
-      }
-    },
-    {
-      "name": "Error 2 - Validation Error (400)",
-      "request": {
-        "method": "POST",
-        "header": [
-          {
-            "key": "Content-Type",
-            "value": "application/json"
-          }
-        ],
-        "body": {
-          "mode": "raw",
-          "raw": "{\n  \"genre\": 123,\n  \"durationSec\": -10\n}"
-        },
-        "url": {
-          "raw": "{{baseUrl}}/api/songs",
-          "host": ["{{baseUrl}}"],
-          "path": ["api", "songs"]
-        }
-      }
-    },
-    {
-      "name": "Error 3 - Record Not Found (404)",
-      "request": {
-        "method": "GET",
-        "header": [],
-        "url": {
-          "raw": "{{baseUrl}}/api/songs/non-existent-id-999",
-          "host": ["{{baseUrl}}"],
-          "path": ["api", "songs", "non-existent-id-999"]
-        }
-      }
-    },
-    {
-      "name": "Error 4 - Unsupported Method (405)",
-      "request": {
-        "method": "DELETE",
-        "header": [],
-        "url": {
-          "raw": "{{baseUrl}}/api/songs",
-          "host": ["{{baseUrl}}"],
-          "path": ["api", "songs"]
         }
       }
     }
